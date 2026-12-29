@@ -1,0 +1,28 @@
+{
+  "Basic": {
+    "sha256": {
+      "phase_batch_2.sh": "350309ce87de2145d121416961ac53e826c54e556d030c98a4133ecdea8d618e",
+      "phase_batch_1.sh": "90310ba90b540e554ed5bf98829805db182e2cd1a6a8968b21f43ae8b611ba95",
+      "phase_batch_0.sh": "14d31628f6adaa59ab52545a319190f8965a2146c5b859373497b97e8192f060",
+      "analyze_phases.py": "4e1a00ea42494a5718ab289340bede1964b19743d7a2836f6e571eb22ed4b811",
+      "config.yaml": "3b9c4a6e4c3a7b067ecda9fa2e8f051f440d3029c117855577e1a9e2089a883e"
+    },
+    "status": "Config saved: output/config.yaml\nAnalysis script written: output/analyze_phases.py\nConfig saved: output/config.yaml\nAnalysis script written: output/analyze_phases.py\nConfig saved: output/config.yaml\nAnalysis script written: output/analyze_phases.py"
+  },
+  "Adaptive (Fixed Counts) Binning - NOTE: Wait times may vary": {
+    "sha256": {
+      "adaptive_bins.csv": "c94379f2d0b1131a279256f6772d7013147498357608ebe2aa975b60512b0720"
+    },
+    "status": "Starting adaptive (fixed-count) binning...\n\ud83d\udcca Saved adaptive bin info \u2192 output/adaptive_bins.csv\nAdaptive binning error: cannot access local variable 'phase_bins' where it is not associated with a value"
+  },
+  "Joint Epoch Fitting": {
+    "sha256": {
+      "phase_batch_2.sh": "19b1204692f47b1d6de355bbaeca96e7ba4745d5cfafbf436ed42e882959c596",
+      "phase_batch_1.sh": "224fbe506a0c16c12d097575a6f88bc615a50d00215938f0e6e7f893a778d3a4",
+      "phase_batch_0.sh": "5ca6391b4b007a90cc2c7f3f2f16b1f7a90669fa0dd09df52a6f106d8dc7069e",
+      "analyze_phases.py": "4e1a00ea42494a5718ab289340bede1964b19743d7a2836f6e571eb22ed4b811",
+      "config.yaml": "3b9c4a6e4c3a7b067ecda9fa2e8f051f440d3029c117855577e1a9e2089a883e"
+    },
+    "status": "Config saved: output/config.yaml\nAnalysis script written: output/analyze_phases.py\nConfig saved: output/config.yaml\nAnalysis script written: output/analyze_phases.py\nConfig saved: output/config.yaml\nAnalysis script written: output/analyze_phases.py\nScripts successfully saved in: output"
+  }
+}
