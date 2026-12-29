@@ -6,6 +6,9 @@ dependencies:
   - python=3.11
   - pyqt
   - numpy
+  - pandas
+  - astropy
+  - tqdm
   - pyyaml
   - paramiko
   - scp
